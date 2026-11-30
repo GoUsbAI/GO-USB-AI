@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T10:24:03.310Z",
+  "generatedAt": "2026-11-30T11:35:31.512Z",
   "base": {
     "name": "go-usb-ai",
     "projectRoot": "/home/runner/work/GO-USB-AI/GO-USB-AI",
@@ -135,18 +135,18 @@
       ]
     },
     "totals": {
-      "files": 42290,
-      "totalLines": 9225564,
-      "blankLines": 472691,
-      "commentLines": 188701,
-      "codeLines": 4146964,
-      "testCodeLines": 4417208
+      "files": 42396,
+      "totalLines": 9254824,
+      "blankLines": 473740,
+      "commentLines": 189780,
+      "codeLines": 4158066,
+      "testCodeLines": 4433238
     }
   },
   "comparison": {
-    "baseMinusBenchmarkLines": -3970709,
-    "basePercentOfBenchmark": 4.25,
-    "benchmarkMultipleOfBase": 23.53,
-    "baseIsLighterByPercent": 95.75
+    "baseMinusBenchmarkLines": -3981811,
+    "basePercentOfBenchmark": 4.24,
+    "benchmarkMultipleOfBase": 23.59,
+    "baseIsLighterByPercent": 95.76
   }
 }
