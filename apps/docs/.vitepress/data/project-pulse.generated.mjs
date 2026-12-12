@@ -1,5 +1,5 @@
 export default {
-  "generatedAt": "2026-12-11T18:11:00.718Z",
+  "generatedAt": "2026-12-12T16:54:12.283Z",
   "hero": {
     "currentLoc": 176255,
     "testLoc": 48424,
@@ -10,17 +10,12 @@ export default {
     "latestReleaseDate": "",
     "latestNoteDate": "2026-05-06",
     "benchmarkName": "openclaw",
-    "benchmarkCodeLines": 4254083,
+    "benchmarkCodeLines": 4256336,
     "basePercentOfBenchmark": 4.14,
     "lighterByPercent": 95.86
   },
   "trends": {
     "locDaily": [
-      {
-        "key": "2026-08-14",
-        "label": "08-14",
-        "value": 176255
-      },
       {
         "key": "2026-08-15",
         "label": "08-15",
@@ -614,6 +609,11 @@ export default {
       {
         "key": "2026-12-11",
         "label": "12-11",
+        "value": 176255
+      },
+      {
+        "key": "2026-12-12",
+        "label": "12-12",
         "value": 176255
       }
     ],
@@ -1667,14 +1667,14 @@ export default {
         "key": "2026-12-11",
         "label": "12-11",
         "value": 48424
+      },
+      {
+        "key": "2026-12-12",
+        "label": "12-12",
+        "value": 48424
       }
     ],
     "commitDaily": [
-      {
-        "key": "2026-11-12",
-        "label": "11-12",
-        "value": 1
-      },
       {
         "key": "2026-11-13",
         "label": "11-13",
@@ -1818,6 +1818,11 @@ export default {
       {
         "key": "2026-12-11",
         "label": "12-11",
+        "value": 1
+      },
+      {
+        "key": "2026-12-12",
+        "label": "12-12",
         "value": 0
       }
     ],
@@ -1880,7 +1885,7 @@ export default {
       {
         "key": "2026-12-07",
         "label": "12-07",
-        "value": 4
+        "value": 5
       }
     ],
     "releaseMonthly": [
@@ -2007,7 +2012,7 @@ export default {
     ],
     "benchmark": {
       "name": "openclaw",
-      "benchmarkCodeLines": 4254083,
+      "benchmarkCodeLines": 4256336,
       "basePercentOfBenchmark": 4.14,
       "lighterByPercent": 95.86
     },
@@ -2193,7 +2198,7 @@ export default {
   },
   "meta": {
     "locProfile": "source",
-    "locGeneratedAt": "2026-12-11T18:10:58.395Z",
+    "locGeneratedAt": "2026-12-12T16:54:10.263Z",
     "sourceCount": {
       "notes": 5,
       "scopes": 8
