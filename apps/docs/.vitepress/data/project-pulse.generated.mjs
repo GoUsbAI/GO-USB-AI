@@ -1,5 +1,5 @@
 export default {
-  "generatedAt": "2026-12-29T09:36:11.693Z",
+  "generatedAt": "2026-12-30T09:20:24.458Z",
   "hero": {
     "currentLoc": 176255,
     "testLoc": 48424,
@@ -10,17 +10,12 @@ export default {
     "latestReleaseDate": "",
     "latestNoteDate": "2026-05-06",
     "benchmarkName": "openclaw",
-    "benchmarkCodeLines": 4473794,
-    "basePercentOfBenchmark": 3.94,
-    "lighterByPercent": 96.06
+    "benchmarkCodeLines": 4481150,
+    "basePercentOfBenchmark": 3.93,
+    "lighterByPercent": 96.07
   },
   "trends": {
     "locDaily": [
-      {
-        "key": "2026-09-01",
-        "label": "09-01",
-        "value": 176255
-      },
       {
         "key": "2026-09-02",
         "label": "09-02",
@@ -614,6 +609,11 @@ export default {
       {
         "key": "2026-12-29",
         "label": "12-29",
+        "value": 176255
+      },
+      {
+        "key": "2026-12-30",
+        "label": "12-30",
         "value": 176255
       }
     ],
@@ -1757,14 +1757,14 @@ export default {
         "key": "2026-12-29",
         "label": "12-29",
         "value": 48424
+      },
+      {
+        "key": "2026-12-30",
+        "label": "12-30",
+        "value": 48424
       }
     ],
     "commitDaily": [
-      {
-        "key": "2026-11-30",
-        "label": "11-30",
-        "value": 1
-      },
       {
         "key": "2026-12-01",
         "label": "12-01",
@@ -1908,6 +1908,11 @@ export default {
       {
         "key": "2026-12-29",
         "label": "12-29",
+        "value": 1
+      },
+      {
+        "key": "2026-12-30",
+        "label": "12-30",
         "value": 0
       }
     ],
@@ -1970,7 +1975,7 @@ export default {
       {
         "key": "2026-12-28",
         "label": "12-28",
-        "value": 1
+        "value": 2
       }
     ],
     "releaseMonthly": [
@@ -2097,9 +2102,9 @@ export default {
     ],
     "benchmark": {
       "name": "openclaw",
-      "benchmarkCodeLines": 4473794,
-      "basePercentOfBenchmark": 3.94,
-      "lighterByPercent": 96.06
+      "benchmarkCodeLines": 4481150,
+      "basePercentOfBenchmark": 3.93,
+      "lighterByPercent": 96.07
     },
     "recentReleaseBatches": []
   },
@@ -2283,7 +2288,7 @@ export default {
   },
   "meta": {
     "locProfile": "source",
-    "locGeneratedAt": "2026-12-29T09:36:09.045Z",
+    "locGeneratedAt": "2026-12-30T09:20:22.063Z",
     "sourceCount": {
       "notes": 5,
       "scopes": 8
